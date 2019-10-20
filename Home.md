@@ -19,7 +19,7 @@ Gentry Jenkins (glj180000)
 	Sindura Boppudi (slb170330)
 	Amiel Vincent (axv171030)
 
-Chris Guerra (cjg170230)
+Chris Guerra (cjg160230)
 	Georpi Ikamba (glx171030)
 	Varika Pinnam (vxp171430)
 	Noman Syed (nas171730)
