@@ -7,6 +7,7 @@ Weekly Meetings
 Progress Report
 
 Minutes of Meetings
+
 Minutes for Team #2 (Anti-thief device)
 
 Call to order
