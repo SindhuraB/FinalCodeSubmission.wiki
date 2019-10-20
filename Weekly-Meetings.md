@@ -1,1 +1,1 @@
-Every Sunday, 10PM-12PM
+Every Sunday, 10AM-12PM
