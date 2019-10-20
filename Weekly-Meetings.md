@@ -1,0 +1,1 @@
+Every Sunday, 10PM-12PM
