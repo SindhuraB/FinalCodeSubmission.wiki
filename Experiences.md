@@ -12,3 +12,6 @@ Noman Syed
 
 Junior Ikamba 
 * Eclipse, Java (Intermediate), HTML, CSS & JavaScript(Beginner)
+
+Labeeba Rana
+* Java (Intermediate), C++/C (Intermediate), C# (Beginner), SQL (Beginner)
