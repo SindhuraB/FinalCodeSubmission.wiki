@@ -1,5 +1,5 @@
 Christopher Guerra
-* Java, Eclipse, C++, C#, C, Bash, SQL
+* Java (Intermediate), C++ (Intermediate), C# (Beginner), C (Intermediate), Bash (Beginner), SQL (Beginner)
 
 Varika Pinnam
 * Java (Intermediate), C++ (Intermediate), HTML (Beginner)
