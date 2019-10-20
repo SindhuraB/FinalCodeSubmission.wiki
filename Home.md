@@ -1,4 +1,4 @@
-Team Members
+[Team Member](https://github.com/SindhuraB/Anti-Theft-Project/wiki/Team-Members)
 
 Experiences
 
