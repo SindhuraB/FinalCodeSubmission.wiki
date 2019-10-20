@@ -10,6 +10,8 @@
 
 [Minutes of Meetings](https://github.com/SindhuraB/Anti-Theft-Project/wiki/Meeting-Minutes)
 
+[Iteration 1 Agenda] (
+
 Minutes for Team #2 (Anti-thief device)
 
 Call to order
