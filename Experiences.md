@@ -6,3 +6,6 @@ Varika Pinnam
 
 Sindhura Boppudi
 * Java (Intermediate), C++ (Intermediate), HTML(Beginner), Android Studio (Beginner)
+
+Noman Syed
+* Java(proficient), C++(Intermediate), JavaScript(Beginner), HTML(Beginner), C# (Beginner), MySQL, Linux/Bash, Eclipse, Xcode
