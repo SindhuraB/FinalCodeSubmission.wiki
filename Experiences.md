@@ -9,3 +9,6 @@ Sindhura Boppudi
 
 Noman Syed
 * Java(proficient), C++(Intermediate), JavaScript(Beginner), HTML(Beginner), C# (Beginner), MySQL, Linux/Bash, Eclipse, Xcode
+
+Junior Ikamba 
+* Eclipse, Java (Intermediate), HTML, CSS & JavaScript(Beginner)
