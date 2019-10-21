@@ -3,7 +3,9 @@
 [Team Contract](https://github.com/SindhuraB/Anti-Theft-Project/wiki/Team-Contract)
 
 [Experiences](https://github.com/SindhuraB/Anti-Theft-Project/wiki/Experiences)
+
 Gentry Jenkins. My experiences with programming up to this point is a very basic understanding of java, C++, basic, and MIPS. I am not proficient in any language and will struggle in this project. 
+
 [Weekly Meetings](https://github.com/SindhuraB/Anti-Theft-Project/wiki/Weekly-Meetings)
 
 [Progress Report](https://github.com/SindhuraB/Anti-Theft-Project/wiki/Progress-Report)
