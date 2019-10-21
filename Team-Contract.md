@@ -1,4 +1,4 @@
-1) Keeping the other team members informed. Communication is vital to the success of any team. Communication leads to building up of trust between the team members. No one works in silos and team success is achieved due to mutual cooperation and understanding.
+1) Keeping the other team members informed. Communication is vital to the success of any team. Communication leads to building up of trust between the team members. No one works in solos and team success is achieved due to mutual cooperation and understanding.
 
 2) Focus on what is best for the team as a whole. The team has to be bigger than an individual team player. The interests of the team have to come first. Besides, care has to be taken that the interests of the team and the team players are in synergy and do not clash.
 
