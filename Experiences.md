@@ -15,3 +15,6 @@ Junior Ikamba
 
 Labeeba Rana
 * Java (Intermediate), C++/C (Intermediate), C# (Beginner), SQL (Beginner)
+
+Zareef Kabir
+* Java (Intermediate), C++/C (Intermediate), Unix (Beginner), HTML (Beginner)
