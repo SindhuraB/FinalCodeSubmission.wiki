@@ -1,3 +1,48 @@
+## Meeting Minutes for 10/21/2019- Team Meeting 3
+
+### Call To Order
+Team meeting for the software currently being developed as a class project at UT Dallas was held on **10/8/2019** on the second floor of the Founders building located at the school previously mentioned. It began at 4:30 pm CST and was presided over by Gentry Jenkins with Labeeba Rana as secretary. 
+
+### Attendees Present
+* Gentry Jenkins (glj180000) 
+* Labeeba Rana (lfr160130) 
+* Sindhura Boppudi (slb170330) 
+* Amiel Vincent (axv171030)
+* Chris Guerra (cjg160230) 
+* Georpi Ikamba (glx171030) 
+* Varika Pinnam (vxp171430) 
+* Zareef Kabir
+
+Absent members: Noman Syed (nas171730)
+
+### Reports
+* Gentry is working on the user stories and test cases. Will be finished very soon with the first iteration/draft. 
+* Repository is set up and working. 
+* Sections of the wiki page have been made and edited
+* Team Contract has been made
+* Agenda for iteration meeting is ready 
+* Progress Report was made by Chris
+
+### Main Discussion during Meeting
+* Gentry discussed how UML is being used mostly in similar projects to ours. 
+* Is it possible to change team meeting timings? Conflicts arose with other students(team members) so we will still be meeting before class on Mondays and more throughout the week as needed
+* Is it possible to change iteration meeting timing?
+* _ All team members still need to review the team contract and sign it_
+* _ Fill out experiences page as well_
+* _ Add operating systems you have experience with _
+                           
+                       _Programming languages_
+
+                       _Wiki Page needs to be revamped/edited _
+* _ Meeting Minutes need to be placed in the right place and new meeting minutes need to be added_
+* _Determine weekly meeting timings _
+
+* Chris gave a short tutorial about the workings of Github for those who are still unfamiliar with using it. 
+* Goals need to be set and iteration task list is needed for the next meeting (and onwards). Self-progress reports for the team were agreed upon.
+
+### Adjournment
+Meeting was adjourned at 5:15pm
+
 ## Meeting Minutes for 10/16/2019- Team Meeting 2
 
 ### Call To Order
