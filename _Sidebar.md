@@ -1,1 +1,0 @@
-[User Stories](https://github.com/SindhuraB/Anti-Theft-Project/wiki/User-Stories)
