@@ -18,3 +18,7 @@ Labeeba Rana
 
 Zareef Kabir
 * Java (Intermediate), C++/C (Intermediate), Unix (Beginner), HTML (Beginner)
+
+Amiel Vincent
+* Java (Intermediate), C++ (Intermediate), HTML (Beginner), Python (Beginner)
+
