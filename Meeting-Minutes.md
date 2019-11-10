@@ -1,7 +1,36 @@
+## Meeting Minutes for 10/30/2019- Team Meeting 4
+
+### Call To Order
+Team meeting for the software currently being developed as a class project at UT Dallas was held on **10/30/2019** on the ground floor of the Founders building located at the school previously mentioned. It began at 4:30 pm CST and was presided over by Gentry Jenkins with Labeeba Rana as secretary. 
+
+### Attendees Present
+* Gentry Jenkins (glj180000) 
+* Labeeba Rana (lfr160130) 
+* Sindhura Boppudi (slb170330) 
+* Amiel Vincent (axv171030)
+* Chris Guerra (cjg160230) 
+* Georpi Ikamba (glx171030) 
+* Varika Pinnam (vxp171430) 
+* Noman Syed (nas171730)
+
+Absent members: 
+* Zareef Kabir
+
+### Reports
+* First iteration meeting details were discussed. TA's input was relayed by Gentry to the rest of the team
+
+### Main Discussion During Meeting
+* All team mates downloaded/configured eclipse to make sure the same work space was being used for the project
+* Chris pushed his work to the repo to show the work done so far 
+* All team mates pushed an example line of code/comment to the repo to make sure they knew how to use Github via Eclipse IDE
+
+### Adjournment
+Meeting was adjourned at 5:15pm
+
 ## Meeting Minutes for 10/21/2019- Team Meeting 3
 
 ### Call To Order
-Team meeting for the software currently being developed as a class project at UT Dallas was held on **10/8/2019** on the second floor of the Founders building located at the school previously mentioned. It began at 4:30 pm CST and was presided over by Gentry Jenkins with Labeeba Rana as secretary. 
+Team meeting for the software currently being developed as a class project at UT Dallas was held on **10/21/2019** on the second floor of the Founders building located at the school previously mentioned. It began at 4:30 pm CST and was presided over by Gentry Jenkins with Labeeba Rana as secretary. 
 
 ### Attendees Present
 * Gentry Jenkins (glj180000) 
@@ -46,7 +75,7 @@ Meeting was adjourned at 5:15pm
 ## Meeting Minutes for 10/16/2019- Team Meeting 2
 
 ### Call To Order
-Team meeting for the software currently being developed as a class project at UT Dallas was held on **10/20/2019** virtually through Google Hangouts. It began at 10:30 am CST and was presided over by Gentry Jenkins with Labeeba Rana as secretary. 
+Team meeting for the software currently being developed as a class project at UT Dallas was held on **10/16/2019** virtually through Google Hangouts. It began at 10:30 am CST and was presided over by Gentry Jenkins with Labeeba Rana as secretary. 
 
 ### Attendees Present
 * Gentry Jenkins (glj180000) 
