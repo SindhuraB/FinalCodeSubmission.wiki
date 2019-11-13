@@ -22,3 +22,6 @@ Zareef Kabir
 Amiel Vincent
 * Java (Intermediate), C++ (Intermediate), HTML (Beginner), Python (Beginner)
 
+Gentry Jenkins
+* Java (beginner), C++ (beginner)
+
