@@ -1,3 +1,30 @@
+## Meeting Minutes for 11/10/2019- Team Meeting 4
+
+### Call To Order
+Team meeting for the software currently being developed as a class project at UT Dallas was held on **11/10/2019** on the 2nd floor of the Founders building located at the school previously mentioned. It began at 5:30 pm CST and was presided over by Gentry Jenkins with Labeeba Rana as secretary. 
+
+### Attendees Present
+* Gentry Jenkins (glj180000) 
+* Labeeba Rana (lfr160130) 
+* Sindhura Boppudi (slb170330) 
+* Chris Guerra (cjg160230) 
+* Georpi Ikamba (glx171030) 
+* Varika Pinnam (vxp171430) 
+* Noman Syed (nas171730)
+
+Absent members: 
+* Zareef Kabir
+* Amiel Vincent (axv171030)
+
+### Main Discussion During Meeting
+* Team paired up according to previously discussed assigned tasks. 
+* User Interface for the project was created
+* Database was created 
+* Eclipse was used and troubleshooted for each team mate to update and upload their code to the repository.
+
+### Adjournment
+Meeting was adjourned at 7:30pm
+
 ## Meeting Minutes for 10/30/2019- Team Meeting 4
 
 ### Call To Order
