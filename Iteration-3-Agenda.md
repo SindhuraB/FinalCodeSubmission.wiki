@@ -1,6 +1,6 @@
 MARS roles:
-Chris Guerra: Moderator
-Chris Guerra/Varika Pinnam: Author
+Moderator: Chris Guerra
+Author: Chris Guerra/Varika Pinnam
 Scribe: Labeeba Rana
 
 Agenda:
