@@ -1,4 +1,5 @@
-User Stories User story 1
+User Stories 
+**User story 1**
 
 As a user, I want to be able to log my personal information, so that I can look it up later and have proof of ownership.
 
@@ -28,7 +29,7 @@ Check the values are stored
 
 The I.D. database will be uploaded
 
-User story 2
+**User story 2**
 
 As a user, I want to be able to get a personal number for the chip in my item, so that I can have a personal identification to my item and a deeper level of security when proving ownership.
 
@@ -56,7 +57,7 @@ The information will be stored
 
 Check the values are stored
 
-User story 3
+**User story 3**
 
 As a user, I want the ability to set a password and log in information, so that I can be the only one that uses my account.
 
